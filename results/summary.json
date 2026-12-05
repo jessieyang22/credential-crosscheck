@@ -1,0 +1,38 @@
+{
+  "providers": 50123,
+  "leie_active_npi_records": 8844,
+  "leie_ny_name_keys": 3383,
+  "leie_matches_name_agree": 90,
+  "leie_matches_with_medicare_row": 2,
+  "leie_matches_nppes_updated_after_exclusion": 10,
+  "flag_counts": {
+    "NPPES_STALE": 26834,
+    "NO_MEDICARE_ENROLLMENT": 18699,
+    "NOT_ENROLLED_IN_NY": 5490,
+    "ENROLLED_STATE_WITHOUT_LISTED_LICENSE": 4750,
+    "NO_NY_LICENSE_LISTED": 5333,
+    "SPECIALTY_MISMATCH": 1031,
+    "NAME_MISMATCH_PPEF": 537,
+    "LEIE_NAME_MATCH_REVIEW": 104,
+    "LEIE_NPI_MATCH": 95,
+    "NO_LICENSE_NUMBER": 2203
+  },
+  "flag_rates_pct": {
+    "NPPES_STALE": 53.5,
+    "NO_MEDICARE_ENROLLMENT": 37.3,
+    "NOT_ENROLLED_IN_NY": 11.0,
+    "ENROLLED_STATE_WITHOUT_LISTED_LICENSE": 9.5,
+    "NO_NY_LICENSE_LISTED": 10.6,
+    "SPECIALTY_MISMATCH": 2.1,
+    "NAME_MISMATCH_PPEF": 1.1,
+    "LEIE_NAME_MATCH_REVIEW": 0.2,
+    "LEIE_NPI_MATCH": 0.2,
+    "NO_LICENSE_NUMBER": 4.4
+  },
+  "worst_severity": {
+    "INFO": 27866,
+    "NONE": 9965,
+    "REVIEW": 12197,
+    "HIGH": 95
+  }
+}

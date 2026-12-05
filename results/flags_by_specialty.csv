@@ -1,0 +1,309 @@
+primary_taxonomy,providers,ENROLLED_STATE_WITHOUT_LISTED_LICENSE,LEIE_NAME_MATCH_REVIEW,LEIE_NPI_MATCH,NAME_MISMATCH_PPEF,NOT_ENROLLED_IN_NY,NO_LICENSE_NUMBER,NO_MEDICARE_ENROLLMENT,NO_NY_LICENSE_LISTED,NPPES_STALE,SPECIALTY_MISMATCH
+Physical Therapist,4443,245,6,8,18,201,320,2481,109,2641,2
+Physician Assistant,3919,299,5,2,85,261,1040,1113,182,1838,17
+Internal Medicine,3377,353,12,20,41,655,1,688,657,1818,90
+"Nurse Practitioner, Family",3079,177,3,0,59,152,0,1135,126,1278,14
+Emergency Medicine,2825,626,1,3,34,757,2,381,621,1271,102
+Family Medicine,2191,237,1,11,33,333,0,434,270,1049,171
+Anesthesiology,2129,299,7,2,19,348,0,422,337,941,9
+"Dentist, General Practice",2022,34,7,3,7,67,0,1542,295,1412,33
+Dentist,1612,27,7,2,5,53,0,1294,270,1026,23
+"Psychologist, Clinical",1555,28,4,1,7,28,0,1128,33,1093,6
+"Radiology, Diagnostic Radiology",1430,392,6,1,10,238,1,312,235,775,5
+Psychologist,1140,13,0,1,5,14,280,898,22,763,10
+"Psychiatry & Neurology, Neurology",1067,147,1,0,11,133,0,219,130,542,26
+Chiropractor,1067,31,8,6,4,35,0,787,19,830,0
+"Internal Medicine, Gastroenterology",1048,94,3,0,12,153,0,145,126,604,7
+Surgery,1007,137,1,1,9,168,0,264,174,545,45
+Ophthalmology,915,98,1,2,7,78,0,209,73,573,4
+Dermatology,845,95,3,1,8,135,0,193,119,418,24
+"Nurse Practitioner, Pediatrics",819,36,0,1,21,37,0,430,13,476,0
+"Physician Assistant, Medical",806,46,2,2,16,44,141,276,30,485,3
+,781,117,4,5,6,88,0,131,95,419,0
+Orthopaedic Surgery,578,96,1,2,4,87,0,140,94,298,14
+Podiatrist,557,49,5,4,3,52,0,154,44,370,0
+Urology,545,73,1,2,3,70,0,124,61,313,8
+Nurse Practitioner,536,32,1,0,11,66,0,220,53,255,1
+"Physician Assistant, Surgical",471,36,0,0,11,38,90,129,23,287,0
+"Podiatrist, Foot & Ankle Surgery",399,62,0,2,7,71,0,75,64,192,0
+"Psychologist, School",339,0,1,0,0,0,204,333,7,241,1
+Hospitalist,273,53,0,0,2,93,0,14,81,60,0
+"Dentist, Orthodontics and Dentofacial Orthopedics",257,2,2,0,0,6,0,240,40,168,2
+"Obstetrics & Gynecology, Maternal & Fetal Medicine",211,23,0,0,5,31,0,32,26,76,0
+"Pediatrics, Pediatric Emergency Medicine",206,17,0,0,2,23,0,38,24,105,5
+"Radiology, Vascular & Interventional Radiology",188,47,1,0,1,37,0,19,41,63,4
+"Obstetrics & Gynecology, Gynecology",185,12,0,0,2,8,0,75,6,120,4
+"Internal Medicine, Critical Care Medicine",180,30,0,0,0,55,0,23,43,64,6
+"Nurse Practitioner, Women's Health",171,6,0,0,6,14,0,80,14,71,2
+Student in an Organized Health Care Education/Training Program,159,21,0,0,1,39,8,86,73,26,0
+"Obstetrics & Gynecology, Reproductive Endocrinology",157,12,0,0,2,14,0,91,10,78,10
+"Physical Therapist, Pediatrics",157,0,0,0,1,1,6,144,0,137,0
+"Psychologist, Clinical Child & Adolescent",155,1,0,0,0,1,55,128,1,82,0
+"Pediatrics, Adolescent Medicine",147,5,0,0,3,9,0,76,3,103,4
+"Internal Medicine, Pulmonary Disease",145,14,1,1,0,31,0,10,26,62,1
+"Surgery, Surgical Oncology",145,21,0,0,1,23,0,43,19,74,6
+"Internal Medicine, Rheumatology",142,12,0,0,1,18,0,23,15,76,0
+"Anesthesiology, Pain Medicine",141,14,0,2,1,14,0,18,11,73,4
+"Nurse Practitioner, Adult Health",134,13,0,0,3,10,0,36,3,59,0
+"Obstetrics & Gynecology, Gynecologic Oncology",133,17,1,0,2,25,0,27,17,64,1
+"Psychiatry & Neurology, Neurology with Special Qualifications in Child Neurology",132,15,0,0,0,15,0,24,21,61,24
+"Nurse Practitioner, Primary Care",129,9,0,0,4,7,0,60,9,47,0
+"Orthopaedic Surgery, Sports Medicine",128,19,0,0,0,26,0,26,21,59,12
+"Dentist, Periodontics",127,3,0,0,2,9,0,95,12,84,2
+"Internal Medicine, Medical Oncology",124,23,0,0,1,19,0,21,14,56,1
+"Dentist, Endodontics",118,5,0,1,1,4,0,89,17,80,2
+"Surgery, Plastic and Reconstructive Surgery",114,18,0,0,0,15,0,36,13,60,2
+"Physical Therapist, Orthopedic",113,6,0,1,0,7,17,61,3,67,0
+"Pharmacist, Oncology",111,0,0,0,0,0,0,111,7,77,0
+"Internal Medicine, Cardiovascular Disease",110,14,0,0,1,19,0,13,12,42,2
+"Dentist, Prosthodontics",104,3,1,0,0,5,0,84,3,69,2
+"Orthopaedic Surgery, Hand Surgery",101,10,0,0,0,20,0,16,17,46,0
+"Nurse Practitioner, Psych/Mental Health",93,9,1,0,1,15,0,16,8,6,1
+"Surgery, Surgical Critical Care",90,8,0,0,0,14,0,8,12,43,14
+"Nurse Practitioner, Gerontology",87,4,0,0,1,12,0,29,9,47,1
+Pediatrics,85,3,0,1,0,11,0,24,5,32,8
+"Podiatrist, Primary Podiatric Medicine",78,8,3,2,1,4,0,34,1,63,0
+"Orthopaedic Surgery, Orthopaedic Surgery of the Spine",77,13,0,0,0,8,0,26,8,50,0
+"Emergency Medicine, Pediatric Emergency Medicine",76,8,0,0,3,8,0,15,6,38,37
+"Psychiatry & Neurology, Psychiatry",75,14,0,0,1,18,0,19,16,36,3
+"Emergency Medicine, Emergency Medical Services",75,14,1,0,0,11,0,18,6,46,9
+"Pediatrics, Pediatric Infectious Diseases",74,7,0,0,0,9,0,24,7,42,9
+"Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",73,12,0,0,0,13,0,21,13,32,0
+"Internal Medicine, Hospice and Palliative Medicine",71,9,0,0,2,18,0,11,17,21,36
+"Surgery, Pediatric Surgery",69,14,0,0,1,15,0,19,10,27,12
+"Pediatrics, Developmental - Behavioral Pediatrics",66,3,0,0,1,12,0,15,9,26,2
+"Psychiatry & Neurology, Vascular Neurology",66,10,0,0,0,12,0,6,11,22,0
+"Internal Medicine, Nephrology",62,3,1,0,1,10,0,2,6,27,3
+"Dermatology, MOHS-Micrographic Surgery",58,11,0,0,1,19,0,2,16,21,1
+"Family Medicine, Adult Medicine",56,3,0,0,1,6,0,17,4,38,19
+"Nurse Practitioner, Obstetrics & Gynecology",56,2,0,0,1,7,0,28,14,35,3
+"Anesthesiology, Critical Care Medicine",55,5,0,0,0,4,0,6,4,17,8
+Thoracic Surgery (Cardiothoracic Vascular Surgery),54,13,0,0,0,12,0,7,10,24,1
+"Internal Medicine, Hematology & Oncology",52,7,0,0,2,14,0,5,10,21,2
+"Radiology, Body Imaging",52,13,0,0,0,3,0,21,2,33,2
+Obstetrics & Gynecology,50,4,0,0,3,9,0,11,8,21,2
+"Obstetrics & Gynecology, Urogynecology and Reconstructive Pelvic Surgery",50,4,0,0,0,10,0,4,11,16,0
+"Dentist, Pediatric Dentistry",50,0,0,0,0,3,0,40,13,22,2
+"Internal Medicine, Infectious Disease",47,6,0,0,0,7,0,5,4,21,0
+"Dermatology, Procedural Dermatology",46,4,0,0,0,1,0,20,2,25,2
+General Practice,45,4,0,0,0,7,0,13,5,16,0
+"Ophthalmology, Retina Specialist",45,3,0,0,1,3,0,2,3,16,0
+"Anesthesiology, Pediatric Anesthesiology",44,8,0,0,0,10,0,8,12,15,0
+"Psychologist, Cognitive & Behavioral",44,1,0,0,0,1,6,36,2,33,0
+"Family Medicine, Sports Medicine",42,4,0,0,0,9,0,6,4,16,4
+"Surgery, Trauma Surgery",42,9,0,0,0,12,0,4,12,18,5
+"Internal Medicine, Interventional Cardiology",41,7,0,0,0,15,0,0,9,9,0
+"Internal Medicine, Endocrinology, Diabetes & Metabolism",40,3,0,0,0,8,0,4,8,20,0
+"Psychiatry & Neurology, Neurocritical Care",40,8,0,0,2,5,0,5,5,13,14
+"Family Medicine, Geriatric Medicine",39,5,0,0,0,5,0,10,4,22,1
+"Chiropractor, Sports Physician",37,1,0,0,0,0,0,27,0,35,0
+"Ophthalmology, Glaucoma Specialist",35,3,0,0,0,2,0,5,1,12,0
+"Registered Nurse, Oncology",35,1,0,0,0,0,0,30,2,13,5
+"Orthopaedic Surgery, Foot and Ankle Surgery",34,5,0,0,0,2,0,14,3,13,3
+"Dentist, Dentist Anesthesiologist Speciality",33,2,0,0,0,2,0,23,16,14,0
+"Family Medicine, Hospice and Palliative Medicine",31,3,0,0,2,6,0,3,3,12,15
+"Orthopaedic Surgery, Pediatric Orthopaedic Surgery",31,7,0,0,0,4,0,7,4,25,1
+Registered Nurse,30,0,0,0,1,1,0,23,2,8,0
+"Ophthalmology, Cornea and External Diseases Specialist",30,7,0,0,0,8,0,2,5,9,0
+Colon & Rectal Surgery,30,8,0,0,0,7,0,1,5,12,0
+"Physical Therapist, Neurology",29,1,0,0,0,1,1,20,1,22,0
+"Orthopaedic Surgery, Orthopaedic Trauma",28,6,0,0,0,5,0,5,4,11,1
+Transplant Surgery,28,4,0,0,0,6,0,4,2,12,2
+"Internal Medicine, Geriatric Medicine",27,2,0,0,0,1,0,4,0,15,0
+"Nurse Practitioner, Acute Care",26,2,0,0,2,5,0,5,2,5,0
+"Nurse Practitioner, Neonatal",26,0,0,0,1,1,0,18,1,14,0
+"Psychiatry & Neurology, Neuromuscular Medicine",25,2,0,0,0,10,0,3,8,5,1
+Clinical Neuropsychologist,24,0,0,0,0,2,2,14,0,11,0
+"Chiropractor, Rehabilitation",24,1,0,0,0,1,0,22,1,21,0
+"Chiropractor, Nutrition",24,0,0,0,0,0,0,18,0,20,0
+"Pain Medicine, Interventional Pain Medicine",23,8,0,1,0,2,0,3,2,7,0
+"Family Medicine, Addiction Medicine",23,3,0,0,0,2,0,7,0,6,6
+Plastic Surgery,22,2,0,0,0,5,0,4,3,11,0
+"Internal Medicine, Transplant Hepatology",20,5,0,0,1,2,0,0,2,4,3
+"Radiology, Pediatric Radiology",20,5,0,0,0,3,0,0,3,8,0
+"Dentist, Oral and Maxillofacial Surgery",20,0,0,0,0,4,0,4,1,9,1
+Neurological Surgery,19,2,0,1,1,5,0,2,1,6,6
+"Internal Medicine, Addiction Medicine",19,1,0,0,0,0,0,4,0,10,2
+"Dermatology, Dermatopathology",19,5,0,0,0,2,0,5,5,9,7
+"Pediatrics, Hospice and Palliative Medicine",18,2,0,0,0,3,0,6,2,11,3
+"Psychiatry & Neurology, Pain Medicine",18,0,0,0,0,3,0,6,2,11,2
+"Ophthalmology, Ophthalmic Plastic and Reconstructive Surgery",18,4,0,0,0,3,0,2,2,5,0
+"Psychiatry & Neurology, Epilepsy",17,1,0,0,0,3,0,0,2,0,0
+"Internal Medicine, Hepatology",17,4,0,0,1,1,0,2,1,14,0
+"Physical Therapist, Geriatrics",17,2,0,0,0,2,0,10,0,10,0
+"Radiology, Radiological Physics",16,0,0,0,0,0,0,12,0,12,1
+Specialist,15,2,0,0,0,0,0,7,0,8,0
+"Ophthalmology, Neuro-ophthalmology",15,1,0,0,0,1,0,0,0,3,4
+"Internal Medicine, Hematology",14,0,0,0,0,3,0,3,3,3,0
+"Urology, Pediatric Urology",14,3,0,0,0,1,0,2,1,4,1
+Acupuncturist,14,1,0,0,0,1,0,13,0,4,0
+"Nurse Anesthetist, Certified Registered",13,1,0,0,1,2,0,1,1,2,0
+"Pediatrics, Neurodevelopmental Disabilities",13,1,0,0,0,0,0,7,0,9,0
+"Dermatology, Pediatric Dermatology",13,0,0,0,0,2,0,2,2,5,0
+"Dentist, Dental Public Health",13,0,1,0,0,1,0,8,1,9,1
+"Chiropractor, Orthopedic",13,0,0,0,0,0,0,8,0,13,0
+Allergy & Immunology,12,1,0,0,0,0,0,4,0,5,0
+"Obstetrics & Gynecology, Complex Family Planning",12,3,0,0,0,2,0,1,1,0,0
+Advanced Practice Midwife,12,1,0,0,0,1,0,7,0,7,0
+"Emergency Medicine, Medical Toxicology",12,1,0,0,1,1,0,1,0,5,2
+"Chiropractor, Neurology",12,0,0,1,0,0,0,9,0,8,0
+"Ophthalmology, Pediatric Ophthalmology and Strabismus Specialist",12,3,0,0,0,0,0,1,0,3,0
+"Dentist, Oral and Maxillofacial Pathology",12,0,0,0,0,1,0,3,0,6,2
+"Psychologist, Addiction (Substance Use Disorder)",12,0,0,0,0,0,2,11,1,6,0
+"Internal Medicine, Sports Medicine",11,3,0,0,0,2,0,1,2,3,6
+"Plastic Surgery, Surgery of the Hand",11,1,0,0,0,2,0,1,2,5,0
+"Surgery, Surgery of the Hand",11,6,0,0,0,1,0,2,3,3,0
+"Urology, Urogynecology and Reconstructive Pelvic Surgery",11,2,0,0,1,1,0,2,2,4,0
+"Clinical Nurse Specialist, Oncology",11,0,0,0,0,2,0,7,1,5,4
+"Counselor, Mental Health",11,0,0,0,0,0,2,11,1,5,0
+"Internal Medicine, Clinical Cardiac Electrophysiology",10,1,0,0,0,3,0,0,0,2,4
+Physical Medicine & Rehabilitation,10,1,0,0,0,1,0,5,3,1,0
+Pharmacist,10,0,0,0,0,0,0,10,0,7,0
+"Emergency Medicine, Sports Medicine",10,1,0,0,0,2,0,2,0,1,2
+"Social Worker, Clinical",10,0,0,0,0,0,0,6,0,4,0
+"Physical Therapist, Sports",10,0,0,0,0,0,1,8,0,7,0
+Social Worker,10,0,0,0,1,0,2,9,0,5,0
+"Pediatrics, Pediatric Pulmonology",9,2,0,0,0,2,0,0,2,4,2
+"Psychologist, Forensic",9,0,0,0,0,0,2,9,0,3,0
+"Psychologist, Counseling",9,1,0,0,0,1,1,7,0,4,1
+"Internal Medicine, Adolescent Medicine",8,0,0,0,0,0,0,1,0,6,3
+"Pediatrics, Sports Medicine",8,0,0,0,0,0,0,1,0,5,5
+"Emergency Medicine, Hospice and Palliative Medicine",8,1,0,0,0,3,0,3,4,3,1
+Physical Therapy Assistant,8,0,0,0,0,0,0,6,0,3,0
+"Chiropractor, Independent Medical Examiner",8,1,0,0,0,1,0,6,0,6,0
+Nuclear Medicine,7,3,0,0,0,1,0,0,2,2,0
+Midwife,7,0,0,0,0,0,0,1,0,3,0
+Oral & Maxillofacial Surgery,7,0,0,0,0,2,0,3,3,1,0
+Behavior Analyst,7,0,0,0,0,0,1,7,3,2,0
+"Internal Medicine, Advanced Heart Failure and Transplant Cardiology",6,1,0,0,2,1,0,0,0,0,1
+"Internal Medicine, Sleep Medicine",6,0,0,0,0,0,0,0,0,3,3
+"Family Medicine, Sleep Medicine",6,4,0,0,0,0,0,0,0,1,1
+"Pediatrics, Pediatric Critical Care Medicine",6,0,0,0,0,0,0,0,0,4,2
+"Psychiatry & Neurology, Hospice and Palliative Medicine",6,0,0,0,0,0,0,2,1,3,2
+"Obstetrics & Gynecology, Obstetrics",6,0,0,0,0,1,0,2,1,1,0
+"Podiatrist, Sports Medicine",6,1,0,0,0,0,0,3,0,3,0
+"Psychologist, Rehabilitation",6,0,0,0,0,0,4,5,0,4,0
+"Psychologist, Health",6,1,0,0,0,1,3,4,1,3,0
+Nutritionist,6,0,0,0,0,0,0,4,0,1,0
+"Psychiatry & Neurology, Sleep Medicine",5,1,0,0,0,1,0,1,0,2,3
+"Psychiatry & Neurology, Behavioral Neurology & Neuropsychiatry",5,0,0,0,0,1,0,1,0,1,0
+"Pharmacist, Emergency Medicine",5,0,0,0,0,0,0,5,1,0,0
+"Registered Nurse, Gastroenterology",5,0,0,0,0,0,0,5,0,0,0
+"Psychologist, Group Psychotherapy",5,0,0,0,0,0,2,5,0,2,0
+"Internal Medicine, Bariatric Medicine",4,0,0,0,1,2,0,1,1,1,1
+"Preventive Medicine, Occupational Medicine",4,0,0,0,0,1,0,1,1,1,0
+General Acute Care Hospital,4,2,0,0,0,0,0,0,1,1,0
+Neuromusculoskeletal Medicine & OMM,4,0,0,0,0,0,0,2,0,0,0
+"Preventive Medicine, Public Health & General Preventive Medicine",4,0,0,0,0,0,0,2,1,1,0
+"Family Medicine, Adolescent Medicine",4,0,0,0,0,0,0,2,0,1,1
+"Obstetrics & Gynecology, Hospice and Palliative Medicine",4,0,0,1,0,0,0,4,0,4,0
+"Dermatology, Clinical & Laboratory Dermatological Immunology",4,1,0,0,0,1,0,2,0,3,0
+"Radiology, Diagnostic Neuroimaging",4,2,0,0,0,1,0,1,0,0,0
+"Ophthalmology, Uveitis and Ocular Inflammatory Disease",4,0,0,0,0,1,0,0,0,4,0
+"Nurse Practitioner, Critical Care Medicine",4,0,0,0,0,0,0,1,0,3,0
+"Psychologist, Psychoanalysis",4,0,0,0,0,0,0,3,0,2,1
+"Medical Genetics, Clinical Genetics (M.D.)",3,0,0,0,0,0,0,1,0,1,0
+"Preventive Medicine, Addiction Medicine",3,0,0,0,0,1,0,0,0,0,0
+"Internal Medicine, Allergy & Immunology",3,0,0,0,0,1,0,1,0,2,0
+"Pediatrics, Pediatric Gastroenterology",3,0,0,0,0,1,0,1,0,1,0
+"Counselor, Addiction (Substance Use Disorder)",3,0,0,0,0,0,1,2,1,0,0
+Licensed Practical Nurse,3,0,0,0,0,0,0,3,0,1,0
+"Nurse Practitioner, Neonatal, Critical Care",3,0,0,0,0,1,0,0,0,2,0
+"Physical Medicine & Rehabilitation, Sports Medicine",3,1,0,0,0,0,0,0,1,1,0
+"Pathology, Dermatopathology",3,0,0,0,0,0,0,1,0,2,0
+Otolaryngology,3,0,0,0,0,2,0,0,0,1,0
+Radiology Practitioner Assistant,3,0,0,0,0,0,0,3,1,2,0
+Optometrist,3,0,0,0,0,0,0,1,0,2,0
+"Registered Nurse, General Practice",3,0,0,0,0,0,0,2,0,2,0
+"Pharmacist, Pharmacist Clinician (PhC)/ Clinical Pharmacy Specialist",3,0,0,0,0,0,0,3,0,2,0
+"Clinic/Center, Oncology",3,1,0,0,0,1,1,1,0,2,2
+"Clinical Nurse Specialist, Adult Health",3,0,0,0,0,0,0,1,0,1,0
+"Nurse Practitioner, Community Health",3,0,0,0,0,0,0,1,0,2,0
+"Dentist, Orofacial Pain",3,0,0,0,0,0,0,3,0,0,0
+Psychoanalyst,3,0,0,0,0,0,0,3,0,1,0
+"Psychologist, Health Service",3,0,0,0,0,0,0,2,0,1,0
+Counselor,3,0,0,0,0,0,2,3,0,1,0
+"Speech-Language Pathologist,  ",2,0,0,0,0,0,0,1,0,1,0
+Phlebology,2,2,0,0,0,1,0,0,2,1,0
+"Registered Nurse, Pediatrics",2,0,0,0,0,0,0,2,0,0,0
+"Nurse Practitioner, Pediatrics, Critical Care",2,0,0,0,0,0,0,1,0,0,0
+"Clinic/Center, Medical Specialty",2,0,0,0,0,1,0,1,0,1,0
+"Pediatrics, Neonatal-Perinatal Medicine",2,1,0,0,0,1,0,0,1,0,0
+"Registered Nurse, Lactation Consultant",2,0,0,0,0,0,0,2,0,1,0
+"Pharmacist, Cardiology",2,0,0,0,0,0,0,2,0,0,0
+"Psychiatry & Neurology, Addiction Psychiatry",2,0,0,0,0,0,0,1,0,0,0
+Independent Medical Examiner,2,0,0,0,0,0,0,2,0,1,0
+"Pathology, Anatomic Pathology",2,0,0,0,0,0,0,2,0,2,0
+"Anesthesiology, Addiction Medicine",2,0,0,0,0,0,0,0,0,1,0
+"Radiology, Diagnostic Ultrasound",2,1,0,0,0,1,0,0,1,0,0
+"Physical Therapist, Ergonomics",2,0,0,0,0,0,0,1,1,1,0
+"Surgery, Hospice and Palliative Medicine",2,0,0,0,0,0,0,2,0,2,0
+"Preventive Medicine, Obesity Medicine",2,0,0,0,0,0,0,0,0,0,0
+"Registered Nurse, Medical-Surgical",2,0,0,0,0,0,0,1,0,0,0
+Early Intervention Provider Agency,2,0,0,0,0,0,1,2,0,0,0
+"Chiropractor, Internist",2,0,0,0,0,0,0,2,0,2,0
+"Clinic/Center, Physical Therapy",2,1,0,0,0,0,0,1,0,2,0
+"Physical Therapist, Electrophysiology, Clinical",2,0,0,0,0,0,0,2,0,1,0
+"Dentist, Oral and Maxillofacial Radiology",2,0,0,0,0,0,0,1,0,1,0
+"Pediatrics, Pediatric Allergy/Immunology",1,0,0,0,0,0,0,0,0,0,1
+"Nuclear Medicine, Nuclear Imaging & Therapy",1,0,0,0,0,0,0,0,0,0,0
+"Spec/Tech, Cardiovascular, Cardiovascular Invasive Specialist",1,0,0,0,0,0,0,0,0,0,0
+"Family Medicine, Bariatric Medicine",1,0,0,0,0,1,0,0,1,0,0
+"Family Medicine, Physician Nutrition Specialist",1,0,0,0,0,0,0,1,0,0,0
+"Preventive Medicine, Medical Toxicology",1,0,0,0,0,0,0,0,0,1,0
+"Pediatrics, Pediatric Hematology-Oncology",1,0,0,0,0,0,0,0,0,0,0
+"Hospice Care, Community Based",1,1,0,0,0,1,0,0,0,0,0
+"Registered Nurse, Neonatal Intensive Care",1,0,0,0,0,0,0,1,0,1,0
+"Pediatrics, Sleep Medicine",1,0,0,0,0,0,0,1,1,1,0
+"Pediatrics, Pediatric Endocrinology",1,0,0,0,0,0,0,1,0,1,0
+"Psychiatry & Neurology, Neurodevelopmental Disabilities",1,0,0,0,0,0,0,0,0,0,0
+"Psychiatry & Neurology, Forensic Psychiatry",1,0,0,0,0,0,0,1,0,0,0
+Clinical Pharmacology,1,0,0,0,0,0,0,1,0,0,0
+"Genetic Counselor, MS",1,0,0,0,0,0,0,1,0,0,0
+"Obstetrics & Gynecology, Bariatric Medicine",1,0,0,0,0,0,0,1,1,0,0
+"Physical Medicine & Rehabilitation, Pain Medicine",1,0,0,0,0,0,0,0,0,1,0
+"Preventive Medicine, Preventive Medicine/Occupational Environmental Medicine",1,0,0,0,0,0,0,1,0,1,0
+"Anesthesiology, Hospice and Palliative Medicine",1,0,0,0,0,0,0,0,0,1,1
+Special Hospital,1,0,0,0,0,0,0,0,0,0,0
+"Specialist/Technologist, Athletic Trainer",1,0,0,0,0,0,0,1,0,1,0
+"Emergency Medicine, Undersea and Hyperbaric Medicine",1,0,0,0,0,0,0,0,0,1,1
+"Clinic/Center, Radiology",1,0,0,0,0,0,0,0,0,1,0
+"Nuclear Medicine, Nuclear Cardiology",1,0,0,0,0,0,0,0,0,1,1
+"Radiology, Therapeutic Radiology",1,1,0,0,0,0,0,0,0,0,1
+"Radiologic Technologist, Mammography",1,0,0,0,0,0,0,1,0,0,0
+"Plastic Surgery, Plastic Surgery Within the Head and Neck",1,0,0,0,0,0,0,1,0,1,0
+"Neuromusculoskeletal Medicine, Sports Medicine",1,0,0,0,0,0,0,1,0,0,0
+"Physical Medicine & Rehabilitation, Spinal Cord Injury Medicine",1,0,0,0,0,0,0,0,0,0,0
+Multi-Specialty,1,0,0,0,0,0,0,0,0,1,0
+"Pharmacist, Ambulatory Care",1,0,0,0,0,0,0,1,0,0,0
+Clinical Nurse Specialist,1,0,0,0,0,0,0,1,0,0,0
+"Pharmacist, Pharmacotherapy",1,0,0,0,0,0,0,1,0,1,0
+"Registered Nurse, Reproductive Endocrinology/Infertility",1,0,0,0,0,1,0,0,0,1,0
+"Clinical Nurse Specialist, Family Health",1,0,0,0,0,0,0,0,0,0,0
+"Clinical Nurse Specialist, Acute Care",1,0,0,0,0,0,0,1,0,0,0
+"Registered Nurse, Case Management",1,0,0,0,0,0,0,1,0,1,0
+"Registered Nurse, School",1,0,0,0,0,0,0,1,0,0,0
+Clinic/Center,1,0,0,0,0,0,0,1,0,1,0
+"Lactation Consultant, Non-RN",1,0,0,0,0,0,0,0,0,1,0
+"Physical Therapist, Hand",1,0,0,0,0,0,0,1,0,1,0
+Massage Therapist,1,0,0,0,0,0,0,1,0,0,0
+Rehabilitation Practitioner,1,0,0,0,0,0,0,0,0,1,0
+Contractor,1,0,0,0,0,0,0,1,0,1,0
+"Pathology, Clinical Pathology",1,0,0,0,0,0,0,1,0,1,0
+Home Health,1,0,0,0,0,0,0,0,0,0,0
+"Podiatrist, Public Medicine",1,1,0,0,0,1,0,0,0,1,0
+Single Specialty,1,0,0,0,0,0,0,0,0,1,0
+"Clinic/Center, Ambulatory Surgical",1,0,0,0,0,0,0,0,0,1,0
+Personal Emergency Response Attendant,1,0,0,0,0,0,0,1,0,1,0
+"Counselor, Professional",1,0,0,0,0,0,1,1,0,1,0
+Art Therapist,1,0,0,0,0,0,0,1,0,0,0
+Community/Behavioral Health,1,0,0,0,0,0,1,1,0,1,0
+Marriage & Family Therapist,1,0,0,0,0,0,1,1,0,0,0
+"Counselor, Pastoral",1,0,0,0,0,0,0,1,0,0,0
+Behavior Technician,1,0,0,0,0,0,1,1,0,0,0
+"Nutritionist, Nutrition, Education",1,0,0,0,0,0,0,1,0,1,0
+Naturopath,1,0,0,0,0,0,0,1,0,0,0
+"Chiropractor, Pediatric Chiropractor",1,0,0,0,0,0,0,1,0,1,0
+"Specialist/Technologist, Other, Electroneurodiagnostic",1,0,0,0,0,0,0,1,0,1,0
+Durable Medical Equipment & Medical Supplies,1,0,0,0,0,0,0,1,0,1,0
+"Chiropractor, Occupational Health",1,0,0,1,0,0,0,1,0,1,0

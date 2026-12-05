@@ -1,0 +1,9 @@
+data/ppef.csv
+data/leie.csv
+data/nppes_raw/
+__pycache__/
+.pytest_cache/
+results/provider_flags.csv
+data/nppes_nyc_sample.jsonl
+fetch.log
+results/leie_npi_matches.csv
